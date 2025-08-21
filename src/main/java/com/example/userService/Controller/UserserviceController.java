@@ -32,4 +32,10 @@ public class UserserviceController {
     public String home(){
         return "Welcome Vaishhhh";
     }
+
+    @GetMapping("/Git")
+    public String Git(){
+        return "Welcome Vaishhhh to Git ";
+    }
+
 }
