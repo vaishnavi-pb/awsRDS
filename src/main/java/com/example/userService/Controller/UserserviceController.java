@@ -38,4 +38,9 @@ public class UserserviceController {
         return "Welcome Vaishhhh to Git ";
     }
 
+    @GetMapping("/Automate")
+    public String Git(){
+        return "Welcome Vaishnavi this is a automate message ";
+    }
+
 }
