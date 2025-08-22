@@ -39,7 +39,7 @@ public class UserserviceController {
     }
 
     @GetMapping("/Automate")
-    public String Git(){
+    public String Automate(){
         return "Welcome Vaishnavi this is a automate message after deploying jenkin ";
     }
 
